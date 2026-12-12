@@ -120,6 +120,14 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
+    title: 'ContamBench: Reusable Stress Workloads for Shared LLM Serving',
+    authors: 'Arman Chhetri, Yinxi Liu',
+    venue:
+      'ICSE 2027 Tool Demonstration and Data Showcase Track (accepted December 12, 2026; to appear), 49th IEEE/ACM International Conference on Software Engineering, Dublin, Ireland, April 25 to May 1, 2027',
+    year: 2027,
+    doi: '10.5281/zenodo.23605512',
+  },
+  {
     title:
       'Metamorphic Stress Testing of Vision-Language Components for Time-Critical Autonomous Systems',
     authors: 'Arman Chhetri, Yinxi Liu',
@@ -174,9 +182,10 @@ export const projects: Project[] = [
     title: 'ContamBench',
     description: [
       'Contamination stress dataset and CLIs for open-weight LLM serving stacks.',
-      'Supports measurement of inference-cost behavior under contaminated or adversarial-style workloads.',
+      'Reusable stress workloads for measuring inference-cost behavior on shared serving stacks.',
       'Used in cross-model and cross-configuration inference-cost evaluation.',
     ],
+    repository: 'https://github.com/armanchhetri/contambench',
   },
   {
     title: 'Build Git from scratch',
